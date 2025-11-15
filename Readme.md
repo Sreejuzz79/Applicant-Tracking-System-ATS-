@@ -163,7 +163,7 @@ This project was developed to address a common challenge in modern job seeking: 
 ## Author
 
 **Sreejesh M S**  
-Python Developer | AI Enthusiast | BCA Student
+Python Developer | AI Enthusiast
 
 Specializing in natural language processing, resume optimization, machine learning, and practical software tool development.
 
